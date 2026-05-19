@@ -1,0 +1,200 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #272c34;
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+}
+
+/* class utilitaria */
+
+.conteiner-principal {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0px auto;
+}
+
+img {
+  max-width: 100%;
+}
+
+header {
+  padding-top: 42px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+header > .conteiner-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list {
+  display: flex;
+  list-style: none;
+  gap: 37px;
+}
+
+.list a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.list a:hover {
+  color: red;
+}
+
+/* fim da estilização do header */
+
+/* estilização do conteudo principal */
+main {
+  padding-top: 45px;
+}
+
+.main-conteudo {
+  gap: 200px;
+  display: flex;
+  align-items: center;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.left {
+  padding-top: 30px;
+}
+
+.left span {
+  display: block;
+}
+.produto {
+  font-size: 2rem;
+}
+.preco {
+  font-size: 4rem;
+  color: #eb1b24;
+  margin-top: 16px;
+}
+
+.left > h1 {
+  font-size: 4rem;
+  color: #f7e6d3;
+}
+
+.left button {
+  border: 2px solid #fff;
+  border-radius: 18px;
+  padding: 10px;
+  margin-right: 12px;
+  color: #fff;
+  background: none;
+  margin-top: 37px;
+}
+
+.botao {
+  display: none;
+}
+
+.left button:hover {
+  background-color: #eb1b24;
+  border: none;
+  cursor: pointer;
+}
+
+.botao button:hover {
+  background-color: #eb1b24;
+  border: none;
+  cursor: pointer;
+}
+
+@media (max-width: 800px) {
+  .main-conteudo {
+    display: block;
+    text-align: center;
+  }
+
+  .left button {
+    display: none;
+  }
+
+  .preco {
+    font-size: 4rem;
+  }
+  .botao {
+    display: flex;
+    width: 40vw;
+    justify-content: space-between;
+    margin: 0px auto;
+    margin-top: 50px;
+  }
+  .botao button {
+    border-radius: 18px;
+    padding: 10px;
+    color: #fff;
+    background: none;
+    border: 2px solid #fff;
+  }
+}
+
+@media (max-width: 650px) {
+  .left > h1 {
+    font-size: 2rem;
+  }
+  .left > span {
+    font-size: 1rem;
+  }
+
+  .left > .preco {
+    font-size: 2rem;
+  }
+  .botao {
+    display: flex;
+    width: 60vw;
+    justify-content: space-between;
+    margin: 0px auto;
+    margin-top: 50px;
+  }
+  .botao button {
+    border-radius: 18px;
+    padding: 10px;
+    color: #fff;
+    background: none;
+    border: 2px solid #fff;
+  }
+}
+
+@media (max-width: 400px) {
+  .left > h1 {
+    font-size: 1.5rem;
+  }
+  .left > span {
+    font-size: 1rem;
+  }
+  header > .conteiner-principal img {
+    display: none;
+  }
+  header > .conteiner-principal {
+    display: flex;
+    justify-content: center;
+  }
+  .botao {
+    display: flex;
+    width: 60vw;
+    justify-content: space-between;
+    margin: 0px auto;
+    margin-top: 50px;
+  }
+  .botao button {
+    border-radius: 18px;
+    padding: 7px;
+    color: #fff;
+    background: none;
+    border: 2px solid #fff;
+  }
+}

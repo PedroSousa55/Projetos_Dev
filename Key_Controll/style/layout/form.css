@@ -1,0 +1,97 @@
+form {
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 1);
+  padding: 30px;
+  margin: 0px auto;
+  margin-bottom: 30px;
+  background-color: var(--form);
+  width: 50vw;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.selects {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.select_setor,
+.select_sala {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.input_respon {
+  display: flex;
+  margin-bottom: 15px;
+  flex-direction: column;
+}
+.input_respon input {
+  outline: none;
+  padding-left: 2px;
+  padding: 5px;
+  border-radius: 9px;
+}
+.input_turno {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.input_turno input {
+  accent-color: #635a5a;
+  margin-left: 10px;
+}
+.input_horario {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+.divEntrega,
+.divRetirada {
+  display: flex;
+  flex-direction: column;
+}
+.btn-cadastrar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+}
+.btn-cadastrar button {
+  text-transform: uppercase;
+  background: var(--destaque);
+  width: 130px;
+  padding: 8px;
+  border-radius: 10px;
+  border: hidden;
+}
+
+.btn-cadastrar button:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+@media (max-width: 730px) {
+  form {
+    width: 80vw;
+  }
+  .selects {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 450px) {
+  .input_horario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+}

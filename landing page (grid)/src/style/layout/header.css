@@ -1,0 +1,48 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+
+header .img {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+}
+nav ul {
+  display: flex;
+  gap: 50px;
+  font-size: 1em;
+}
+nav ul li {
+  list-style: none;
+}
+nav li a {
+  text-decoration: none;
+  color: var(--cor3);
+}
+
+nav li a:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+@media (max-width: 750px) {
+  header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  nav ul {
+    font-size: 0.8em;
+  }
+}
+
+@media (max-width: 550px) {
+  nav ul {
+    font-size: 0.5em;
+    gap: 20px;
+  }
+}

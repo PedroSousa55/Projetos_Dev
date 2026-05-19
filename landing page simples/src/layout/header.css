@@ -1,0 +1,41 @@
+header{
+    font-family: 'poppins', sans-serif;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: var(--cor1);
+}
+
+.logo{
+    padding-left: 30px;
+
+}
+nav ul{
+    padding-right: 30px;
+    display: flex;
+    gap: 40px;;
+}
+
+nav li{
+    list-style: none;
+    font-weight: bold;
+}
+
+nav a{
+    text-decoration: none;
+    color: var(--cor2);
+}
+
+nav a:hover{
+    cursor: pointer;
+    color: var(--cor5);
+}
+  
+
+@media (max-width: 430px){
+    header{
+        flex-direction: column;
+        gap: 10px;
+    }
+}

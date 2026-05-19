@@ -1,0 +1,83 @@
+.contact {
+  display: flex;
+  flex-direction: column;
+  width: 80%;
+  margin: 0px auto;
+  margin-top: 60px;
+}
+.img-ctt img {
+  width: 100%;
+  height: 100%;
+}
+.contact h2 {
+  font-size: 3em;
+  font-weight: 200;
+  color: var(--cor5);
+  margin-bottom: 30px;
+}
+
+.form-ctt {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 70px;
+}
+
+.form-ctt .form {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.form input {
+  border: none;
+  width: 390px;
+  height: 40px;
+  background-color: var(--cor8);
+  padding-left: 30px;
+  font-size: 1em;
+}
+
+.form input::placeholder {
+  color: var(--cor7);
+  font-size: 0.8em;
+}
+.form textarea {
+  border: none;
+  width: 390px;
+  height: 190px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 10px;
+  background-color: var(--cor8);
+}
+
+form textarea::placeholder {
+  color: var(--cor7);
+  font-size: 0.9em;
+}
+
+.contact button {
+  width: 220px;
+  height: 70px;
+  font-size: 0.9em;
+  color: var(--cor1);
+  background-color: var(--cor3);
+  border: none;
+}
+
+.contact button:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+@media (max-width: 1024px) {
+  .form-ctt {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .form input,
+  .form textarea {
+    width: 100%;
+  }
+}

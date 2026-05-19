@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+:root{
+    --cor1: #e3eef3;
+    --cor2: #c8c8c8;
+    --cor3: #2D4F47;
+    --cor4: #154639;
+    --cor5: #1B3830;
+    --cor6: #043D2C;
+    --cor7: #BACDC8;
+    --cor8: #184639;
+    --cor9: #EE761E;
+    --cor10: #ed9f68;
+    
+    
+}
+
+body{
+    background-color: var(--cor1);
+    font-family: 'Inter', sans-serif;
+}
+.conteiner_central {
+    border: 2px solid red;
+    width: 1024px;
+    height: 1024px;
+    margin: 0px auto;
+    margin-top: 50px;
+    border-radius: 50px;
+}
+
+
+

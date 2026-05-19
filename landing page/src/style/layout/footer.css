@@ -1,0 +1,46 @@
+footer{ 
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    background-color: var(--cor8);  
+    padding: 10px;
+}
+.rodape{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    width: 100%;
+}
+
+.contato, .email{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.direitos{
+    display: flex;
+    justify-content: center;
+}
+
+@media(max-width: 630px){
+    .rodape{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contato, .email{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.5;
+    }
+}
+
+@media(max-width: 515px){
+    .direitos{
+        font-size: 0.7rem;
+    }
+}
+
+

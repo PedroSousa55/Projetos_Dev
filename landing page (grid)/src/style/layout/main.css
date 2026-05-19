@@ -1,0 +1,59 @@
+.declaracao {
+  margin: 0px auto;
+  margin-top: 70px;
+  width: 80%;
+}
+
+.declaracao h2 {
+  font-size: 3em;
+  font-weight: 200;
+  color: var(--cor5);
+}
+
+.box-declaracao {
+  display: flex;
+}
+
+.mission {
+  display: flex;
+  align-items: center;
+  width: 80%;
+  margin: 0px auto;
+}
+.mission span {
+  font-size: 9em;
+  font-weight: bold;
+  color: var(--cor5);
+}
+.mission p {
+  width: 350px;
+  text-align: justify;
+  padding-left: 20px;
+  font-size: 1em;
+  font-weight: 300;
+  color: var(--cor3);
+}
+
+@media (max-width: 1050px) {
+  .box-declaracao {
+    flex-direction: column;
+  }
+  .declaracao h2 {
+    margin-left: 0px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .declaracao h2 {
+    font-size: 1.5em;
+  }
+
+  .mission span {
+    font-size: 3em;
+  }
+
+  .mission p {
+    font-size: 0.7em;
+  }
+}

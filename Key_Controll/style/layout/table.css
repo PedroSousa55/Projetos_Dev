@@ -1,0 +1,50 @@
+#table {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.8rem;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-bottom: 20px;
+  color: red;
+}
+
+table {
+  width: 100%;
+  height: 100%;
+  color: var(--text);
+}
+th {
+  background: var(--destaque);
+  border: none;
+  padding: 2px;
+}
+
+td {
+  background: var(--form);
+  border: none;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 3px;
+  padding-left: 5px;
+}
+
+td button {
+  text-transform: uppercase;
+  border-radius: 5px;
+  width: 100%;
+  background: var(--destaque);
+  border: hidden;
+  padding: 2px;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 540px) {
+  #table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+}

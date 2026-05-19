@@ -1,0 +1,204 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Castoro+Titling&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Oswald:wght@200..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    font-size: 15px;
+}
+
+.conteiner{
+    width: 100%;
+    max-width: 1700px;
+    margin: 0px auto;
+}
+
+header{
+    font-family: "Inter", sans-serif;
+    background-color: #000000;
+    width: 100%;
+    max-width: 1700px;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    
+}
+
+header > .conteiner{
+    width: 70%;
+}
+
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+    gap: 33px;
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #979696;
+}
+
+a:hover{
+    color: white;
+}
+
+/* main do site */
+main{
+    width: 100%;
+    background-image: url(../images/Capa.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 53vh;
+    padding-top: 20px;
+    padding-left: 15px;
+}
+
+
+.titulo{
+    padding: 60px;
+}
+h1{
+    color: #E6E6E7;
+    font-size: 40px;
+    font-family: "Inter", sans-serif;
+}
+
+.titulo span{
+    display: block;
+    color: #3B7F9D;
+    padding-top: 10px;
+    font-size: 17px;
+    font-family: "Inter", sans-serif;
+}
+
+.titulo span:hover{
+    text-decoration: underline;
+}
+
+
+.titulo button{
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 7px;
+    border-style: hidden;
+    font-size: 14px;
+    color: #7E7E7E;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+/* sections "sobre" */
+
+
+.sobre{
+    width: 80%;
+    margin: 0px auto;
+    
+    max-width: 1700px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+}
+
+.left{
+    width: 70%;
+}
+.left h2{
+    text-transform: capitalize;
+    margin-bottom: 25px
+}
+
+.left p{
+    line-height: 25px;
+    font-size: 17px;
+}
+
+
+/* seçao dos projetos */
+
+
+.projetos{
+    width: 80%;
+    max-width: 1700px;
+    margin: 0px auto;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+
+h3{
+    font-family: "Poppins", sans-serif;
+    font-size: 25px;
+    line-height: 50px;
+    
+}
+
+.box-projetos > span{
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    color: #99999A;
+}
+
+.box-img{
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 70px;
+    margin-top: 40px;
+}
+
+.button-final{
+    display: flex;
+    justify-content: center;
+}
+.button-final > button{
+    width: 180px;
+    height: 40px;
+    background-color: #171817;
+    color: #ABABAA;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+/* rodapé */
+
+footer{
+    width: 100%;
+    background-color: #000000;
+    padding: 10px;
+}
+
+footer > nav{
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1700px;
+    margin: 0px auto;
+}
+.rodape{
+    color: #79797A;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.box-icons{
+    display: flex;
+    gap: 25px;
+}

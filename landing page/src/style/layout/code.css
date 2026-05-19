@@ -1,0 +1,108 @@
+section .desenv {
+  width: 248px;
+  height: 231px;
+  background-color: var(--cor7);
+  border-radius: 20px;
+  box-shadow: 2px 1px 5px 1px #787878;
+  text-align: center;
+}
+
+.desenv img {
+  display: flex;
+  margin: 0px auto;
+  margin-top: 27px;
+  margin-bottom: 20px;
+}
+
+.desenv img + span {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--cor4);
+  line-height: 50px;
+}
+
+.desenv img + span + span {
+  font-size: 17px;
+  color: var(--cor4);
+}
+
+.desenv img + span:hover {
+  text-decoration: underline;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+section .mob {
+  width: 248px;
+  height: 231px;
+  background-color: var(--cor7);
+  border-radius: 20px;
+  box-shadow: 2px 1px 5px 1px #787878;
+
+  text-align: center;
+}
+
+.mob img {
+  display: flex;
+  margin: 0px auto;
+  margin-top: 27px;
+  margin-bottom: 20px;
+}
+
+.mob img + span {
+  display: block;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--cor4);
+  line-height: 50px;
+}
+
+.mob img + span + span {
+  font-size: 17px;
+  color: var(--cor4);
+}
+
+.mob img + span:hover {
+  text-decoration: underline;
+  font-weight: 100;
+  cursor: pointer;
+}
+
+section .desig {
+  width: 248px;
+  height: 231px;
+  background-color: var(--cor7);
+  border-radius: 20px;
+  box-shadow: 2px 1px 5px 1px #787878;
+  text-align: center;
+}
+
+.desig img {
+  display: flex;
+  margin: 0px auto;
+  margin-top: 27px;
+  margin-bottom: 20px;
+}
+
+.desig img + span {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--cor4);
+  line-height: 50px;
+}
+
+.desig img + span + span {
+  display: block;
+  font-size: 17px;
+  color: var(--cor4);
+}
+
+
+
+
+@media(max-width: 820){
+  .cards article{
+    display: flex;
+    
+  }
+}
